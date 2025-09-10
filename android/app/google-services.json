@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "298259605300",
+    "project_id": "rebuyapp-34f58",
+    "storage_bucket": "rebuyapp-34f58.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:298259605300:android:5c8a2ad9cb2bb156e92761",
+        "android_client_info": {
+          "package_name": "com.example.rebuy_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwFdGucp2781VW-_7ellkoaXqECvetSWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
